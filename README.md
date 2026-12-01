@@ -1,8 +1,6 @@
 <<<<<<< HEAD
 # CustomerIQ — AI-Powered Customer Intelligence & Lifetime Value Prediction
 
-A local, portfolio-ready project combining customer analytics, unsupervised learning,
-churn prediction, customer lifetime value (CLV) regression, explainability and a Streamlit dashboard.
 
 ## What is included
 
@@ -36,7 +34,7 @@ The dataset is licensed CC BY 4.0; retain attribution to the UCI Machine Learnin
 - Python 3.10 or 3.11 recommended
 - Windows, macOS or Linux
 - NVIDIA GPU is optional. The core tree-based ML models run on CPU.
-- GRU/deep-learning forecasting is intentionally not required for the core 1–2 month deliverable.
+
 
 ## Windows setup (PowerShell)
 
