@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CustomerIQ — AI-Powered Customer Intelligence & Lifetime Value Prediction
 
 A local, portfolio-ready project combining customer analytics, unsupervised learning,
@@ -117,3 +118,6 @@ Raw dataset files and large model artifacts are ignored by `.gitignore`. Commit 
 - Add customer cohort retention analysis.
 - Add MLflow experiment tracking.
 - Add user authentication only if the application genuinely requires it.
+=======
+# customer-intelligence-ai
+>>>>>>> 00330ccbd770a324611820ff72d777df5a7336b1
