@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+artifacts/models/*
+artifacts/reports/*
+!artifacts/models/.gitkeep
+!artifacts/reports/.gitkeep
+*.db
+*.sqlite
+.DS_Store

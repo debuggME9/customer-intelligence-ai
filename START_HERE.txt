@@ -1,0 +1,21 @@
+CUSTOMERIQ — START HERE
+
+1. Install Python 3.10/3.11.
+2. Open PowerShell in this folder.
+3. Create/activate a virtual environment:
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+4. Install:
+   pip install -r requirements.txt
+5. Download UCI Online Retail II and place workbook at:
+   data\raw\online_retail_II.xlsx
+6. Train:
+   python train.py --input data/raw/online_retail_II.xlsx
+7. Run:
+   streamlit run app/app.py
+
+Quick software demo:
+   python train.py --input data/sample/demo_transactions.csv --demo
+
+NOTE: Demo data is synthetic. Use the real UCI dataset for project results.
+See README.md for methodology, limitations and GitHub instructions.
